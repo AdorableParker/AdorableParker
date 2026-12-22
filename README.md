@@ -1,4 +1,3 @@
-<!-- <img width="910" src="https://user-images.githubusercontent.com/35246761/171882440-3528e0a3-95a3-4569-8ef0-99cf8711b0c2.jpg"> -->
 
 <img width="1013" src="imgs/head.png">
 
@@ -52,7 +51,7 @@
 
 * 熟悉 `VMware ESXi`、`OpenStack`
 * 熟悉 `Linux`、`Windows Server` 运维
-* 拥有 `HCIP 云计算方向` 证书 ~~马上就过期~~
+* ~~拥有 `HCIP 云计算方向` 证书~~ 已经过期力
 
 ## Statistics
 
